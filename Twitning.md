@@ -1,7 +1,7 @@
 # Twitter relay for Lightning JSON-RPC interface
 
 ## Twitning Commands
- * [CONNECT](connect)
+ * [CONNECT](#connect)
  * GETINFO
  * INVOICE
  * PAY
