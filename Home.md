@@ -18,4 +18,4 @@ One of the following:
 
 #### Example
 
-![connect](https://raw.githubusercontent.com/elaineo/twitning/master/docs/connect.png)
+<img src="https://raw.githubusercontent.com/elaineo/twitning/master/docs/connect.png" width="600">
