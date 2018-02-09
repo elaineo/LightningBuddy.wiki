@@ -17,7 +17,7 @@ None.
 
 #### Returns
 
-`URI` - Lightning node URI, in the form of `node_id`@`host` (which can end in `:port` if not default)
+* `URI` - Lightning node URI, in the form of `node_id`@`host` (which can end in `:port` if not default)
 
 #### Example
 
@@ -34,7 +34,7 @@ One of the following:
 
 #### Returns
 
-`node_id` - Node ID of connected peer
+* `node_id` - Node ID of connected peer
 
 #### Example
 
@@ -50,7 +50,7 @@ Request an invoice for some amount. This command is usually issued between bots 
 
 #### Returns
 
-`invoice` - [BOLT11](https://github.com/lightningnetwork/lightning-rfc/blob/master/11-payment-encoding.md) invoice for payer
+* `invoice` - [BOLT11](https://github.com/lightningnetwork/lightning-rfc/blob/master/11-payment-encoding.md) invoice for payer
 
 #### Example
 
@@ -67,7 +67,7 @@ Pay a Twitter user. This command is issued as an instruction from the bot owner 
 
 #### Returns
 
-`preimage` - payment preimage which hashes to the 'payment_hash' generated in the invoice, to prove that the payment was successful.
+* `preimage` - payment preimage which hashes to the 'payment_hash' generated in the invoice, to prove that the payment was successful.
 
 #### Example
 
@@ -82,6 +82,6 @@ Fund payment channel to a Twitter user's lightning node. This command is issued 
 
 #### Returns
 
-`funding_txid` - Transaction ID of funding transaction
+* `funding_txid` - Transaction ID of funding transaction
 
 #### Example
