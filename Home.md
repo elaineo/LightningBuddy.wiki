@@ -17,3 +17,5 @@ One of the following:
 * `URI` - Target node, in the form of `pubkey`@`host` (which can end in `:port` if not default)
 
 #### Example
+
+![connect](https://raw.githubusercontent.com/elaineo/twitning/master/docs/connect.png)
