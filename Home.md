@@ -5,7 +5,7 @@ Twitter relay for Lightning JSON-RPC interface
  * [CONNECT](#connect)
  * [GETINVOICE](#getinvoice)
  * [PAY](#pay)
- * FUNDCHANNEL
+ * [FUNDCHANNEL](#fundchannel)
 
 ### GETINFO
 
@@ -51,7 +51,17 @@ Pay a Twitter user. This command is issued as an instruction from the bot owner 
 #### Parameters
 * `amount` - Amount to send, in satoshis
 * `username` - Twitter user that you wish to pay
+* `description` (optional) - Description of payment
 
 #### Example
 
 <img src="https://raw.githubusercontent.com/elaineo/twitning/master/docs/pay.png" width="600">
+
+### FUNDCHANNEL
+
+Fund payment channel to a Twitter user's lightning node. This command is issued as an instruction from the bot owner to the bot.
+
+#### Parameters
+* `username` - Twitter user that you wish to fund a channel with
+
+#### Example
