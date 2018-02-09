@@ -15,6 +15,10 @@ Request information about the lightning node attached to a bot. This command is 
 
 None.
 
+#### Returns
+
+`URI` - Lightning node URI, in the form of `node_id`@`ip address`:`port`
+
 #### Example
 
 <img src="https://raw.githubusercontent.com/elaineo/twitning/master/docs/getinfo.png" width="600">
