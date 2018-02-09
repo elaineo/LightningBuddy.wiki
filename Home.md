@@ -3,8 +3,8 @@ Twitter relay for Lightning JSON-RPC interface
 ## Twitning Commands
  * [GETINFO](#getinfo)
  * [CONNECT](#connect)
+ * [PAY](#pay)
  * INVOICE
- * PAY
  * FUNDCHANNEL
 
 ### GETINFO
@@ -21,11 +21,11 @@ None.
 
 ### CONNECT
 
-Connect to another lightning node.
+Connect to another lightning node. This command is issued as an instruction from the bot owner to the bot.
 
 #### Parameters
 One of the following:
-* `username` - Twitter username
+* `username` - Twitter user that you wish to connect to
 * `URI` - Target node, in the form of `pubkey`@`host` (which can end in `:port` if not default)
 
 #### Example
