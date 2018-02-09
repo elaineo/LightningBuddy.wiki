@@ -32,7 +32,7 @@ One of the following:
 
 <img src="https://raw.githubusercontent.com/elaineo/twitning/master/docs/connect.png" width="600">
 
-### CONNECT
+### PAY
 
 Pay a Twitter user. This command is issued as an instruction from the bot owner to the bot.
 
@@ -41,3 +41,5 @@ Pay a Twitter user. This command is issued as an instruction from the bot owner 
 * `username` - Twitter user that you wish to pay
 
 #### Example
+
+<img src="https://raw.githubusercontent.com/elaineo/twitning/master/docs/pay.png" width="600">
