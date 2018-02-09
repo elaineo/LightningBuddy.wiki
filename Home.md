@@ -32,6 +32,10 @@ One of the following:
 * `username` - Twitter user that you wish to connect to
 * `URI` - Target node, in the form of `node_id`@`host` (which can end in `:port` if not default)
 
+#### Returns
+
+`node_id` - Node ID of connected peer
+
 #### Example
 
 <img src="https://raw.githubusercontent.com/elaineo/twitning/master/docs/connect.png" width="600">
@@ -43,6 +47,10 @@ Request an invoice for some amount. This command is usually issued between bots 
 #### Parameters
 * `amount` - Amount to invoice, in satoshis
 * `description` (optional) - Description of invoice
+
+#### Returns
+
+`invoice` - [BOLT11](https://github.com/lightningnetwork/lightning-rfc/blob/master/11-payment-encoding.md) invoice for payer
 
 #### Example
 
@@ -56,6 +64,10 @@ Pay a Twitter user. This command is issued as an instruction from the bot owner 
 * `amount` - Amount to send, in satoshis
 * `username` - Twitter user that you wish to pay
 * `description` (optional) - Description of payment
+
+#### Returns
+
+`invoice` 
 
 #### Example
 
