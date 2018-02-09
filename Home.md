@@ -85,3 +85,5 @@ Fund payment channel to a Twitter user's lightning node. This command is issued 
 * `funding_txid` - Transaction ID of funding transaction
 
 #### Example
+
+<img src="https://raw.githubusercontent.com/elaineo/twitning/master/docs/fundchannel.png" width="600">
