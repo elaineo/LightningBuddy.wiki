@@ -32,13 +32,17 @@ One of the following:
 
 <img src="https://raw.githubusercontent.com/elaineo/twitning/master/docs/connect.png" width="600">
 
-### GETINFO
+### GETINVOICE
 
 Request an invoice for some amount. This command is usually issued between bots following a payment instruction.
 
 #### Parameters
 * `amount` - Amount to invoice, in satoshis
 * `description` (optional) - Description of invoice
+
+#### Example
+
+<img src="https://raw.githubusercontent.com/elaineo/twitning/master/docs/getinvoice.png" width="600">
 
 ### PAY
 
