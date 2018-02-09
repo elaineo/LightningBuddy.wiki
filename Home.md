@@ -67,7 +67,7 @@ Pay a Twitter user. This command is issued as an instruction from the bot owner 
 
 #### Returns
 
-`invoice` 
+`preimage` - payment preimage which hashes to the 'payment_hash' generated in the invoice, to prove that the payment was successful.
 
 #### Example
 
@@ -79,5 +79,9 @@ Fund payment channel to a Twitter user's lightning node. This command is issued 
 
 #### Parameters
 * `username` - Twitter user that you wish to fund a channel with
+
+#### Returns
+
+`funding_txid` - Transaction ID of funding transaction
 
 #### Example
