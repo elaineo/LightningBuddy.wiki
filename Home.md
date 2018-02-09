@@ -3,8 +3,8 @@ Twitter relay for Lightning JSON-RPC interface
 ## Twitning Commands
  * [GETINFO](#getinfo)
  * [CONNECT](#connect)
+ * [GETINVOICE](#getinvoice)
  * [PAY](#pay)
- * INVOICE
  * FUNDCHANNEL
 
 ### GETINFO
@@ -31,6 +31,14 @@ One of the following:
 #### Example
 
 <img src="https://raw.githubusercontent.com/elaineo/twitning/master/docs/connect.png" width="600">
+
+### GETINFO
+
+Request an invoice for some amount. This command is usually issued between bots following a payment instruction.
+
+#### Parameters
+* `amount` - Amount to invoice, in satoshis
+* `description` (optional) - Description of invoice
 
 ### PAY
 
