@@ -31,3 +31,13 @@ One of the following:
 #### Example
 
 <img src="https://raw.githubusercontent.com/elaineo/twitning/master/docs/connect.png" width="600">
+
+### CONNECT
+
+Pay a Twitter user. This command is issued as an instruction from the bot owner to the bot.
+
+#### Parameters
+* `amount` - Amount to send, in satoshis
+* `username` - Twitter user that you wish to pay
+
+#### Example
