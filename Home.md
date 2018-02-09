@@ -1,11 +1,23 @@
 Twitter relay for Lightning JSON-RPC interface
 
 ## Twitning Commands
- * [CONNECT](#connect)
  * [GETINFO](#getinfo)
+ * [CONNECT](#connect)
  * INVOICE
  * PAY
  * FUNDCHANNEL
+
+### GETINFO
+
+Request information about the lightning node attached to a bot.
+
+#### Parameters
+
+None.
+
+#### Example
+
+
 
 ### CONNECT
 
