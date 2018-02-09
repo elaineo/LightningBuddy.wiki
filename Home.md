@@ -1,6 +1,6 @@
 Twitter relay for Lightning JSON-RPC interface
 
-## Twitning Commands
+## LightningBuddy Commands
  * [GETINFO](#getinfo)
  * [CONNECT](#connect)
  * [GETINVOICE](#getinvoice)
