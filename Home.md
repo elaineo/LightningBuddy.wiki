@@ -17,7 +17,7 @@ None.
 
 #### Returns
 
-`URI` - Lightning node URI, in the form of `node_id`@`ip address`:`port`
+`URI` - Lightning node URI, in the form of `node_id`@`host` (which can end in `:port` if not default)
 
 #### Example
 
@@ -30,7 +30,7 @@ Connect to another lightning node. This command is issued as an instruction from
 #### Parameters
 One of the following:
 * `username` - Twitter user that you wish to connect to
-* `URI` - Target node, in the form of `pubkey`@`host` (which can end in `:port` if not default)
+* `URI` - Target node, in the form of `node_id`@`host` (which can end in `:port` if not default)
 
 #### Example
 
