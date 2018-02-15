@@ -5,6 +5,19 @@ FaucetBot is a Testnet Lightning Faucet that will open a payment channel upon re
  * [GETBALANCE](#getbalance)
  * [GETINFO](LightningBuddy-Commands#getinfo)
 
+### OPENFAUCET
+
+Create a payment channel with FaucetBot.
+ 
+#### Parameters
+
+* `amount' (optional) - Number of satoshis to commit to the channel. Will default to maximum amount available if not specified.
+* `balance` (optional) - Initial balance in satoshis. 
+
+#### Returns
+
+* `funding_txid` - Transaction ID of funding transaction
+
 <img src="https://raw.githubusercontent.com/elaineo/LightningBuddy/master/docs/faucet.png" width=600>
 
 ### GETBALANCE
