@@ -10,7 +10,7 @@ cd LightningBuddy
 ```
 ### Install Dependencies
 
-If using c-Lightning, install `pylightning` and skip to **Config.py**.
+If using c-Lightning, install `pylightning` and skip to [Config.py](#Config.py).
 
 ```
 pip install pylightning
@@ -28,9 +28,9 @@ Compile the proto file:
 python -m grpc_tools.protoc --proto_path=googleapis:. --python_out=. --grpc_python_out=. rpc.proto
 ```
 
-### Config.py
+## Config.py
 
-Fill in `config.py`:
+Fill in `config.py`. Create a new Twitter account to serve as your LightningBuddy. Go to https://apps.twitter.com/ to get your API keys. Don't forget to fill in your screen name as the bot owner.
 ```
 #!/usr/bin/env python
 
@@ -41,7 +41,7 @@ twitter = { 'consumer_key': '',
             'access_token_secret': '' }
             
 # Replace with your own name
-twitter_owner = 'Elaine0u' 
+twitter_owner = 'eiaine' 
 
 ## Default Channel creation parameters
 CHANNEL_AMOUNT = 100000  # in satoshis
@@ -64,4 +64,9 @@ NODE_ADDRESS = '<external_ip_addr>'
 NODE_PORT = 9735
 ```
 
-Next, Create a payment channel to [@FaucetBot](https://twitter.com/FaucetBot0).
+Ready? Now run LightningBuddy:
+```
+python lndbuddy.py
+```
+
+Next, Create a payment channel to [@FaucetBot](https://twitter.com/FaucetBot0) or explore [LightningBuddy commands](https://github.com/elaineo/LightningBuddy/wiki/LightningBuddy-Commands).
