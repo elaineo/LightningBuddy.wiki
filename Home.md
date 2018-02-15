@@ -69,6 +69,6 @@ Ready? Now run LightningBuddy:
 python lndbuddy.py
 ```
 
-Next: 
+## Next: 
 * [Create a payment channel](https://github.com/elaineo/LightningBuddy/wiki/FaucetBot) to @FaucetBot 
 * Explore [LightningBuddy commands](https://github.com/elaineo/LightningBuddy/wiki/LightningBuddy-Commands)
