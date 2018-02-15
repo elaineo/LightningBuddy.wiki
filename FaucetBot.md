@@ -1,4 +1,6 @@
-FaucetBot is a Testnet Lightning Faucet that will open a payment channel upon request. The payment channel can be opened with an initial balance. 
+<img src="https://raw.githubusercontent.com/elaineo/LightningBuddy/master/docs/faucetbot.png" width=250>
+
+[FaucetBot](https://twitter.com/FaucetBot0) is a Testnet Lightning Faucet that will open a payment channel upon request. The payment channel can be opened with an initial balance. 
 
 ## FaucetBot Commands
  * [OPENFAUCET](#openfaucet)
