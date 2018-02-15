@@ -1,7 +1,7 @@
 ## Getting started
 Install `bitcoind` and `lnd`: https://github.com/lightningnetwork/lnd
 
-**Or**, Install bitcoind and c-Lightning: https://github.com/ElementsProject/lightning
+**Or**, Install `bitcoind` and `c-Lightning`: https://github.com/ElementsProject/lightning
 
 ### Install LightningBuddy:
 ```
