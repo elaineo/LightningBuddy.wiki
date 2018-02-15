@@ -64,9 +64,9 @@ NODE_ADDRESS = '<external_ip_addr>'
 NODE_PORT = 9735
 ```
 
-Ready? Now run LightningBuddy:
+Ready? Now run LightningBuddy (use the `--clightning` flag for c-Lightning, else it defaults to LND):
 ```
-python lndbuddy.py
+python main.py [--clightning]
 ```
 
 ## Next: 
