@@ -77,6 +77,7 @@ Fund payment channel to a Twitter user's lightning node. This command is issued 
 
 #### Parameters
 * `username` - Twitter user that you wish to fund a channel with
+* `amount` (optional) - Number of satoshis to commit to the channel. Will default to amount set in `config.py`
 
 #### Returns
 
