@@ -13,7 +13,7 @@ Create a payment channel with FaucetBot.
  
 #### Parameters
 
-* `amount' (optional) - Number of satoshis to commit to the channel. Will default to maximum amount available if not specified.
+* `amount` (optional) - Number of satoshis to commit to the channel. Will default to maximum amount available if not specified.
 * `balance` (optional) - Initial balance in satoshis. 
 
 #### Returns
