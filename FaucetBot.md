@@ -32,8 +32,8 @@ None.
 
 #### Returns
 
-* `WalletBalance` - Balance of FaucetBot's lightning node wallet
-* `ChannelBalance` - Sum of channels balances denominated in satoshis
+* `wallet_balance` - Balance of FaucetBot's lightning node wallet
+* `channel_balance` - Sum of channels balances denominated in satoshis
 
 #### Example
 
